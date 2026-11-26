@@ -98,8 +98,7 @@
 
   /* Über mich */
   .about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px;align-items:center}
-  .portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:radial-gradient(circle at 50% 30%,var(--halo),var(--surface) 70%);
-    border:1px solid var(--line);display:grid;place-items:center;font:italic 500 5rem var(--display);color:var(--accent);max-width:100%}
+  .portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:200px 200px 24px 24px;border:1px solid var(--line);max-width:100%}
   .about h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:20px}
   .about p{margin-bottom:16px;max-width:58ch;color:var(--muted)}
   .about p.light{font:italic 500 1.7rem/1.3 var(--display);color:var(--ink);margin:24px 0}
@@ -134,7 +133,7 @@
   <header class="hero">
     <div class="topbar">
       <div class="brand">Mamisa Ramazani</div>
-      <a class="btn ghost" href="#podcast">Zum Podcast</a>
+      <a class="btn ghost" href="https://sites.libsyn.com/563905" target="_blank" rel="noopener">Zum Podcast</a>
     </div>
     <h1>Schon wieder das Gleiche?</h1>
     <h2>Erlaube dir, dass 2027 anders sein darf.</h2>
@@ -203,7 +202,7 @@
 
   <section>
     <div class="about">
-      <div class="portrait" role="img" aria-label="Platzhalter für das Foto von Mamisa">M</div>
+      <img class="portrait" src="images/mamisa.jpg" width="900" height="1200" alt="Mamisa Ramazani lächelt in die Kamera, die Hand auf dem Herzen" loading="lazy">
       <div>
         <p class="eyebrow" style="margin-bottom:12px">Deine Begleiterin</p>
         <h2>Ich bin Mamisa</h2>
@@ -212,7 +211,7 @@
         <p class="light">Du bist ein Licht. Ich helfe dir, dich daran zu erinnern.</p>
         <div class="row">
           <a class="btn" href="#anmeldung">Ich bin dabei</a>
-          <a class="btn ghost" id="podcast" href="#" rel="noopener">Love, Light &amp; Miracle Podcast</a>
+          <a class="btn ghost" href="https://sites.libsyn.com/563905" target="_blank" rel="noopener">Love, Light &amp; Miracle Podcast</a>
         </div>
       </div>
     </div>
@@ -286,7 +285,7 @@
 
   <footer>
     <nav>
-      <a href="#" id="podcast-footer">Love, Light &amp; Miracle – Podcast</a>
+      <a href="https://sites.libsyn.com/563905" target="_blank" rel="noopener">Love, Light &amp; Miracle – Podcast</a>
       <a href="#impressum" data-open="impressum">Impressum</a>
       <a href="#datenschutz" data-open="datenschutz">Datenschutz</a>
     </nav>
